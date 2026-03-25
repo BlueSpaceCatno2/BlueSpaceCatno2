@@ -1,4 +1,4 @@
-I am a C#, c, assembly, python, and shell dev.
-I primarily post my shell programs to this account
-(I keep my cool programs to myself)
-BlueSpaceCat is NOT related to my user.
+Abandoning github due to extrenuous AI use.
+No pull requests will be merged or modified, moving to codeberg as user "Heckyah"
+
+I encourage you to get out while you still can too.
